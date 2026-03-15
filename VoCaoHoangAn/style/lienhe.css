@@ -1,0 +1,83 @@
+body{
+font-family:Arial;
+background:#f4f6fb;
+margin:0;
+}
+
+.header{
+display:flex;
+justify-content:space-between;
+padding:20px 60px;
+background:#111;
+color:white;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+}
+
+.contact-page{
+padding:60px;
+text-align:center;
+}
+
+.contact-container{
+display:flex;
+gap:40px;
+margin-top:40px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.contact-info{
+background:white;
+padding:30px;
+border-radius:10px;
+width:300px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact-form{
+background:white;
+padding:30px;
+border-radius:10px;
+width:350px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact-form form{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+padding:10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+.contact-form button{
+padding:12px;
+border:none;
+background:#ff4d4d;
+color:white;
+cursor:pointer;
+}
+
+footer{
+margin-top:50px;
+padding:20px;
+background:#111;
+color:white;
+text-align:center;
+}
+.map{
+margin-top:20px;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}

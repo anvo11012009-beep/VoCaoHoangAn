@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Giỏ Hàng</title>
+<link rel="stylesheet" href="style/giohang.css">
+</head>
+
+<body>
+
+<header class="header">
+
+<div class="logo">Ân Bán Giày</div>
+
+<nav>
+<a href="index.html">Trang chủ</a>
+<a href="sanpham.html">Sản phẩm</a>
+<a href="lienhe.html">Liên Hệ</a>
+</nav>
+
+</header>
+
+
+<h1>Giỏ hàng của bạn</h1>
+
+<table>
+
+<thead>
+<tr>
+<th>Ảnh</th>
+<th>Tên</th>
+<th>Giá</th>
+<th>Số lượng</th>
+<th>Tổng</th>
+<th>Xóa</th>
+</tr>
+</thead>
+
+<tbody id="cartItems"></tbody>
+
+</table>
+
+
+<h2 class="total">
+Tổng tiền: <span id="totalPrice">0</span>đ
+</h2>
+
+
+<!-- FORM THANH TOÁN -->
+
+<section class="contact-form">
+
+<h2>Thông tin đặt hàng</h2>
+
+<form>
+
+
+
+<input type="text" placeholder="Địa chỉ giao hàng" required>
+
+
+<label>Phương thức thanh toán</label>
+
+<select id="paymentMethod" onchange="showQR()">
+
+<option value="cod">
+Thanh toán khi nhận hàng (COD)
+</option>
+
+<option value="bank">
+Chuyển khoản ngân hàng
+</option>
+
+</select>
+
+
+<!-- QR CODE -->
+
+<div id="qr-section" style="display:none">
+
+<h3>Quét mã QR để thanh toán</h3>
+
+<div id="qrcode"></div>
+
+<p>
+Ngân hàng: MB Bank <br>
+Chủ tài khoản: AN BAN GIAY <br>
+STK: 0928858951
+</p>
+
+</div>
+
+
+<textarea placeholder="Ghi chú đơn hàng"></textarea>
+
+<button type="submit">Đặt hàng</button>
+
+</form>
+
+</section>
+
+
+<footer>
+<p>© 2026 Ân Bán Giày</p>
+</footer>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="script/giohang.js"></script>
+
+<script>
+
+function showQR(){
+
+let method = document.getElementById("paymentMethod").value
+let qr = document.getElementById("qr-section")
+
+if(method === "bank"){
+
+qr.style.display = "block"
+
+new QRCode(document.getElementById("qrcode"),{
+text:"Thanh toan AN BAN GIAY 123456789",
+width:200,
+height:200
+})
+
+}else{
+
+qr.style.display = "none"
+
+}
+
+}
+
+</script>
+
+</body>
+</html>

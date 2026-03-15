@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sản phẩm | Ân Bán Giày</title>
+<link rel="stylesheet" href="style/sanpham.css">
+</head>
+
+<body>
+
+<header class="header">
+
+<div class="logo">Ân Bán Giày</div>
+
+<nav>
+<a href="index.html">Trang chủ</a>
+<a href="giohang.html">Giỏ hàng</a>
+<a href="lienhe.html">Liên hệ</a>
+</nav>
+
+</header>
+
+
+<section class="banner">
+<h1>Tất Cả Sản Phẩm</h1>
+<p>Chọn đôi giày phù hợp với phong cách của bạn</p>
+</section>
+
+
+<section class="controls">
+
+<input type="text" id="search" placeholder="Tìm giày..." onkeyup="searchProduct()">
+
+<select id="brandFilter" onchange="filterBrand()">
+<option value="all">Tất cả hãng</option>
+<option value="nike">Nike</option>
+<option value="adidas">Adidas</option>
+<option value="puma">Puma</option>
+<option value="jordan">Jordan</option>
+</select>
+
+</section>
+
+
+<section class="products">
+
+<div class="product-grid">
+
+
+<div class="product nike">
+
+<img src="image/images.jfif">
+
+<h3>Nike Air Force 1</h3>
+
+<p class="price">2.500.000đ</p>
+
+<button onclick="addCart('Nike Air Force 1',2500000,'image/images.jfif')">
+Thêm vào giỏ
+</button>
+
+</div>
+
+
+<div class="product adidas">
+
+<img src="image/images (1).jfif">
+
+<h3>Adidas Ultraboost</h3>
+
+<p class="price">3.200.000đ</p>
+
+<button onclick="addCart('Adidas Ultraboost',3200000,'image/images (1).jfif')">
+Thêm vào giỏ
+</button>
+
+</div>
+
+
+<div class="product puma">
+
+<img src="image/images (2).jfif">
+
+<h3>Puma RS-X</h3>
+
+<p class="price">2.100.000đ</p>
+
+<button onclick="addCart('Puma RS-X',2100000,'image/images (2).jfif')">
+Thêm vào giỏ
+</button>
+
+</div>
+
+
+<div class="product jordan">
+
+<img src="image/air-jordan-1-bred-15386260916631827280678.png">
+
+<h3>Jordan 1</h3>
+
+<p class="price">4.000.000đ</p>
+
+<button onclick="addCart('Jordan 1',4000000,'image/air-jordan-1-bred-15386260916631827280678.png')">
+Thêm vào giỏ
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+<footer>
+<p>© 2026 Ân Bán Giày</p>
+</footer>
+
+<script src="script/sanpham.js"></script>
+
+</body>
+</html>
